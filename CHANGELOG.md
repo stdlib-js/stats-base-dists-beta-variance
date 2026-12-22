@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-27)
+## Unreleased (2026-12-22)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`b41aa7e`](https://github.com/stdlib-js/stdlib/commit/b41aa7eee831f65dc046b31c0360d3a64fae86d7) - **refactor:** use `constants/float64/nan` in `stats/base/dists/beta/variance` [(#17748)](https://github.com/stdlib-js/stdlib/pull/17748) _(by Poorav Rastogi)_
 -   [`e22c23b`](https://github.com/stdlib-js/stdlib/commit/e22c23bcfa67e4c62d6751a26c9945628d6bd22b) - **test:** migrate `stats/base/dists/beta/variance` to ULP-based assertions [(#14837)](https://github.com/stdlib-js/stdlib/pull/14837) _(by Athan Reines)_
 -   [`b5b7b4c`](https://github.com/stdlib-js/stdlib/commit/b5b7b4cf9937655b9167cb0145394c787f36faeb) - **refactor:** add `isnan` guards [(#13362)](https://github.com/stdlib-js/stdlib/pull/13362) _(by Philipp Burckhardt)_
 -   [`ac2de21`](https://github.com/stdlib-js/stdlib/commit/ac2de219ef2fb87ceb61360e6c267c5ab1e3cdbb) - **style:** replace erroneous tab character with space _(by Philipp Burckhardt)_
@@ -28,11 +29,12 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Harsh Yadav
 -   Philipp Burckhardt
+-   Poorav Rastogi
 
 </section>
 
